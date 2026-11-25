@@ -1,0 +1,46 @@
+GET : Recuperer des donnees
+POST : Creer ou envoyer les donnees
+PUT : Remplacer une ressource
+PATCH : Modifier partiellement une ressource
+DELETE : Supprimer une ressource
+
+REST : Representational State Transfer, c'est un style d'architecture qui definit dses 
+regles poermettant a des applications de communiquer avec un serveur a travers des requettes HTTP
+
+une API REST organise generalement les donnees sous formne de ressources
+comme users, apprenants, enseignants, produits, paiement....
+
+endpoint : est une adresse permettant d'acceder a une ressource ou d'effectuer une operation
+ex : https://monsite.com/api/apprenants 
+
+ressource : represente une donnee ou un ensemble des donnees disponibles
+
+requete HTTP : est une demande envoyee par le client au serveur
+
+reponse HTTP : est le resultat retourne par le serveur apres traitement de la requete
+
+Payload : est le contenu des donnees envoyees dans une requete ou retournees dans une reponse
+
+JSON : JavaScript Object Notation, est un format leger utiliser pour echanger des donnees entre applications
+
+CODES DE STATUT HTTP
+
+200 : Requette reussie
+201 : ressource Creer
+204 : Succes sans contenu
+400 : requete incorette
+401 : authentification necessaire ou invalide
+403 : Acces interdit
+404 : ressource introuvable
+405 : methode HTTP non autorisee
+422 : donnees non valides
+500 : Erreur interne du serveur
+503 : service indisponible
+
+PARAMETRES URL 
+parametre de chemin fait partie directement du chemin URL
+ex : https://jsonplaceholder.typicode.com/users/12
+    https://monsite.com/api/apprenants/12
+
+Parametre de requete (query parameter) est ajoute apres le ?
+ex : https://monsite.com/api/apprenants?classe=L2&option=Information 
