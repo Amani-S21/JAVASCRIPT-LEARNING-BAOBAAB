@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    background: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+input, button {
+    padding: 12px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.apprenant {
+    background: white;
+    padding: 15px;
+    margin: 10px auto;
+    max-width: 600px;
+    border-radius: 8px;
+}
