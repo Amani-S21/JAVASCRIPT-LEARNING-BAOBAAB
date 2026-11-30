@@ -1,0 +1,14 @@
+4 PRINCIPES DE POO
+
+1. encapsulation : consiste a regroupoer les donnees et les 
+methodes dans une meme structure et a l'acces a certaines donnees
+
+2. abstraction : consiste a montrer les functionnality essentielles 
+d'un objet sans exposer tous les details son fonctionnement 
+interne
+
+3. heritage : permet a un objet ou une classe de reprendre les 
+caracteristiques d'une autre classe
+
+4. polymorphise : permet a differentes classes de proposer 
+une meme methode avec des comportements differents
