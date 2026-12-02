@@ -12,3 +12,6 @@ caracteristiques d'une autre classe
 
 4. polymorphise : permet a differentes classes de proposer 
 une meme methode avec des comportements differents
+
+une classes est un model qui decrit les proprietes et les comportements que pourront avoir ses objets
+Un object cree a apartir d'une classe est appele une instance
