@@ -1,0 +1,17 @@
+  en js, toutes les variables ne sont pas accessibles partout dans un programme
+  JavaScript utilise 3 types de propriete
+
+  global scope
+  function scope
+  block scope
+
+  global scope (portee globale) : une variable globale declaree en dehors des functions 
+  et des blocs
+  peut generalement utilisee dans differents parties du programmes
+
+  function scope (portee d'une fonction) : une variable declaree avec let ou const a 
+  l'interieur d'une fonction est accessible uniquement dans cette fonction
+
+  block scope (portee d'un bloc) : un bloc est generalement delimite par les accollades
+  les variables declarees avec let et const a l'intereiur d'un bloc ne sont accessibles 
+  qu'a l'interieur de ce bloc 
