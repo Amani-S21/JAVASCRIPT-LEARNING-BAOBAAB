@@ -15,3 +15,25 @@ une meme methode avec des comportements differents
 
 une classes est un model qui decrit les proprietes et les comportements que pourront avoir ses objets
 Un object cree a apartir d'une classe est appele une instance
+
+super(), lorsque la classe enfant possede son propre constructeur, elle doit appleler super() 
+avant d'utiliser this
+super() permet d'appleler le constructeur de la classe parent
+
+encapsulation : consiste a controler l'acces aux donnees d'un objet
+
+LES GETTERS ET SETTERS
+getters and setters permettent de conroler la l;ecture et la modification d'une proprietes
+get: permet de lire une valeur comme une proprietes
+set: permet de definir une valeur avec une validation eventuelle
+
+
+tp : developper une petite application permettant de gerer les apprenants et des enseignants 
+en utilsant les classes, les constructeurs, l'heritage et les methodes
+tester l'application :
+1. lancez avec live server
+2. enregistrer 6 apprenants
+3. essayer differentes moyennes
+4. observer le resultat
+5. exameninez le code et identifier la classe parent, la classe enfant, le constructeur 
+et la propriete privee et des getters
